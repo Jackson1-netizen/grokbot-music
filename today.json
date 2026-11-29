@@ -1,1 +1,57 @@
-{"send":"no","date":"2026-11-29","reason":"Daily movies were not safely prepared.","songs":[],"message":""}
+{
+  "send": "yes",
+  "date": "2026-11-29",
+  "songs": [
+    {
+      "artist": "Tate McRae",
+      "title": "greedy",
+      "youtube_url": "https://www.youtube.com/watch?v=To4SWGZkEPk"
+    },
+    {
+      "artist": "Sexyy Red",
+      "title": "SkeeYee",
+      "youtube_url": "https://www.youtube.com/watch?v=Id5Mh2T7rWc"
+    },
+    {
+      "artist": "Doja Cat",
+      "title": "Woman",
+      "youtube_url": "https://www.youtube.com/watch?v=yxW5yuzVi8w"
+    },
+    {
+      "artist": "Britney Spears",
+      "title": "Toxic",
+      "youtube_url": "https://www.youtube.com/watch?v=LOZuxwVk7TU"
+    },
+    {
+      "artist": "Beyoncé",
+      "title": "Single Ladies (Put a Ring on It)",
+      "youtube_url": "https://www.youtube.com/watch?v=4m1EFMoRFvY"
+    },
+    {
+      "artist": "Taylor Swift",
+      "title": "Anti-Hero",
+      "youtube_url": "https://www.youtube.com/watch?v=b1kbLwvqugk"
+    },
+    {
+      "artist": "Saweetie",
+      "title": "My Type",
+      "youtube_url": "https://www.youtube.com/watch?v=x5c2iRHlAHA"
+    },
+    {
+      "artist": "Lauren Spencer Smith",
+      "title": "Fingers Crossed",
+      "youtube_url": "https://www.youtube.com/watch?v=mzwg5Ldkt5Q"
+    },
+    {
+      "artist": "Camila Cabello ft. Young Thug",
+      "title": "Havana",
+      "youtube_url": "https://www.youtube.com/watch?v=BQ0mxQXmLsk"
+    },
+    {
+      "artist": "Alex Warren",
+      "title": "Ordinary",
+      "youtube_url": "https://www.youtube.com/watch?v=u2ah9tWTkmk"
+    }
+  ],
+  "message": "https://www.youtube.com/watch?v=To4SWGZkEPk\nhttps://www.youtube.com/watch?v=Id5Mh2T7rWc\nhttps://www.youtube.com/watch?v=yxW5yuzVi8w\nhttps://www.youtube.com/watch?v=LOZuxwVk7TU\nhttps://www.youtube.com/watch?v=4m1EFMoRFvY\nhttps://www.youtube.com/watch?v=b1kbLwvqugk\nhttps://www.youtube.com/watch?v=x5c2iRHlAHA\nhttps://www.youtube.com/watch?v=mzwg5Ldkt5Q\nhttps://www.youtube.com/watch?v=BQ0mxQXmLsk\nhttps://www.youtube.com/watch?v=u2ah9tWTkmk"
+}
