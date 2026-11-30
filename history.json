@@ -3618,5 +3618,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=u2ah9tWTkmk"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "songs": [
+      {
+        "artist": "GloRilla",
+        "title": "F.N.F. (Let's Go)",
+        "youtube_url": "https://www.youtube.com/watch?v=ww6ykF2ktaI"
+      },
+      {
+        "artist": "Doja Cat",
+        "title": "Woman",
+        "youtube_url": "https://www.youtube.com/watch?v=yxW5yuzVi8w"
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Diamonds",
+        "youtube_url": "https://www.youtube.com/watch?v=lWA2pjMjpBs"
+      },
+      {
+        "artist": "Flo Milli",
+        "title": "Never Lose Me",
+        "youtube_url": "https://www.youtube.com/watch?v=z67xXk8aNIk"
+      },
+      {
+        "artist": "City Girls",
+        "title": "Act Up",
+        "youtube_url": "https://www.youtube.com/watch?v=F_VsAvS1kuo"
+      },
+      {
+        "artist": "Harry Styles",
+        "title": "As It Was",
+        "youtube_url": "https://www.youtube.com/watch?v=H5v3kku4y6Q"
+      },
+      {
+        "artist": "Dua Lipa",
+        "title": "Don't Start Now",
+        "youtube_url": "https://www.youtube.com/watch?v=oygrmJFKYZY"
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Wrecking Ball",
+        "youtube_url": "https://www.youtube.com/watch?v=My2FRPA3Gf8"
+      },
+      {
+        "artist": "Taylor Swift",
+        "title": "Anti-Hero",
+        "youtube_url": "https://www.youtube.com/watch?v=b1kbLwvqugk"
+      },
+      {
+        "artist": "Ice Spice",
+        "title": "In Ha Mood",
+        "youtube_url": "https://www.youtube.com/watch?v=RIJbCb1KrOk"
+      }
+    ]
   }
 ]
