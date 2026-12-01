@@ -3673,5 +3673,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=RIJbCb1KrOk"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "songs": [
+      {
+        "artist": "Nicki Minaj",
+        "title": "Barbie Tingz",
+        "youtube_url": "https://www.youtube.com/watch?v=eppa0RXRU-I"
+      },
+      {
+        "artist": "LISA",
+        "title": "ROCKSTAR",
+        "youtube_url": "https://www.youtube.com/watch?v=hbcGx4MGUMg"
+      },
+      {
+        "artist": "SZA",
+        "title": "Kill Bill",
+        "youtube_url": "https://www.youtube.com/watch?v=MSRcC626prw"
+      },
+      {
+        "artist": "Ariana Grande & Social House",
+        "title": "boyfriend",
+        "youtube_url": "https://www.youtube.com/watch?v=9SRxBTtspYM"
+      },
+      {
+        "artist": "Lizzo",
+        "title": "Still Bad",
+        "youtube_url": "https://www.youtube.com/watch?v=NDM9zFwok0A"
+      },
+      {
+        "artist": "Madison Beer",
+        "title": "Reckless",
+        "youtube_url": "https://www.youtube.com/watch?v=TFHCew8DnC0"
+      },
+      {
+        "artist": "Cassie",
+        "title": "Me & U",
+        "youtube_url": "https://www.youtube.com/watch?v=zVJ5gsLeCSM"
+      },
+      {
+        "artist": "Gracie Abrams",
+        "title": "Close To You",
+        "youtube_url": "https://www.youtube.com/watch?v=PmJuMNGp5YE"
+      },
+      {
+        "artist": "Ciara ft. Missy Elliott",
+        "title": "Work",
+        "youtube_url": "https://www.youtube.com/watch?v=vD6qaYFVUng"
+      },
+      {
+        "artist": "Tinashe",
+        "title": "Bouncin",
+        "youtube_url": "https://www.youtube.com/watch?v=8gueFdP9WI4"
+      }
+    ]
   }
 ]
