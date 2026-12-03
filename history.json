@@ -3783,5 +3783,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=m8_8tMzmpTg"
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "songs": [
+      {
+        "artist": "Doja Cat",
+        "title": "Paint The Town Red",
+        "youtube_url": "https://www.youtube.com/watch?v=m4_9TFeMfJE"
+      },
+      {
+        "artist": "Ava Max",
+        "title": "Sweet but Psycho",
+        "youtube_url": "https://www.youtube.com/watch?v=WXBHCQYxwr0"
+      },
+      {
+        "artist": "Jordin Sparks",
+        "title": "Battlefield",
+        "youtube_url": "https://www.youtube.com/watch?v=suPlYwJ3YvM"
+      },
+      {
+        "artist": "Dua Lipa",
+        "title": "New Rules",
+        "youtube_url": "https://www.youtube.com/watch?v=k2qgadSvNyU"
+      },
+      {
+        "artist": "GloRilla & Cardi B",
+        "title": "Tomorrow 2",
+        "youtube_url": "https://www.youtube.com/watch?v=zwa7NzNBQig"
+      },
+      {
+        "artist": "Ariana Grande",
+        "title": "7 rings",
+        "youtube_url": "https://www.youtube.com/watch?v=QYh6mYIJG2Y"
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Midnight Sky",
+        "youtube_url": "https://www.youtube.com/watch?v=aS1no1myeTM"
+      },
+      {
+        "artist": "Normani",
+        "title": "Motivation",
+        "youtube_url": "https://www.youtube.com/watch?v=FKXSh14svlQ"
+      },
+      {
+        "artist": "Cardi B",
+        "title": "Up",
+        "youtube_url": "https://www.youtube.com/watch?v=rCiBgLOcuKU"
+      },
+      {
+        "artist": "Nicki Minaj",
+        "title": "Starships",
+        "youtube_url": "https://www.youtube.com/watch?v=SeIJmciN8mo"
+      }
+    ]
   }
 ]
