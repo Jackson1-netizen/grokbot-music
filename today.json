@@ -1,1 +1,57 @@
-{"send": "no", "date": "2026-12-04", "songs": [], "message": "", "reason": "Daily movies were not safely prepared."}
+{
+  "send": "yes",
+  "date": "2026-12-04",
+  "songs": [
+    {
+      "artist": "Beyoncé",
+      "title": "CUFF IT (Official Lyric Video)",
+      "youtube_url": "https://www.youtube.com/watch?v=yrtWLyp5gLI"
+    },
+    {
+      "artist": "Olivia Rodrigo",
+      "title": "vampire",
+      "youtube_url": "https://www.youtube.com/watch?v=RlPNh_PBZb4"
+    },
+    {
+      "artist": "Taylor Swift",
+      "title": "Love Story",
+      "youtube_url": "https://www.youtube.com/watch?v=8xg3vE8Ie_E"
+    },
+    {
+      "artist": "Lizzo",
+      "title": "Truth Hurts",
+      "youtube_url": "https://www.youtube.com/watch?v=P00HMxdsVZI"
+    },
+    {
+      "artist": "Saweetie",
+      "title": "Tap In",
+      "youtube_url": "https://www.youtube.com/watch?v=jUIrolORx6M"
+    },
+    {
+      "artist": "J Balvin & Willy William",
+      "title": "Mi Gente",
+      "youtube_url": "https://www.youtube.com/watch?v=wnJ6LuUFpMo"
+    },
+    {
+      "artist": "Sia",
+      "title": "Unstoppable (Official Audio)",
+      "youtube_url": "https://www.youtube.com/watch?v=cxjvTXo9WWM"
+    },
+    {
+      "artist": "Mabel",
+      "title": "Mad Love",
+      "youtube_url": "https://www.youtube.com/watch?v=hY1tULEr4-4"
+    },
+    {
+      "artist": "Kali Uchis",
+      "title": "telepatía",
+      "youtube_url": "https://www.youtube.com/watch?v=bn_p95HbHoQ"
+    },
+    {
+      "artist": "P!nk",
+      "title": "Raise Your Glass",
+      "youtube_url": "https://www.youtube.com/watch?v=XjVNlG5cZyQ"
+    }
+  ],
+  "message": "https://www.youtube.com/watch?v=yrtWLyp5gLI\nhttps://www.youtube.com/watch?v=RlPNh_PBZb4\nhttps://www.youtube.com/watch?v=8xg3vE8Ie_E\nhttps://www.youtube.com/watch?v=P00HMxdsVZI\nhttps://www.youtube.com/watch?v=jUIrolORx6M\nhttps://www.youtube.com/watch?v=wnJ6LuUFpMo\nhttps://www.youtube.com/watch?v=cxjvTXo9WWM\nhttps://www.youtube.com/watch?v=hY1tULEr4-4\nhttps://www.youtube.com/watch?v=bn_p95HbHoQ\nhttps://www.youtube.com/watch?v=XjVNlG5cZyQ"
+}
