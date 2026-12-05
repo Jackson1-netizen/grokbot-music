@@ -3893,5 +3893,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=XjVNlG5cZyQ"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "songs": [
+      {
+        "artist": "Missy Elliott",
+        "title": "Lose Control (feat. Ciara & Fat Man Scoop)",
+        "youtube_url": "https://www.youtube.com/watch?v=na7lIb09898"
+      },
+      {
+        "artist": "Dua Lipa",
+        "title": "Physical",
+        "youtube_url": "https://www.youtube.com/watch?v=9HDEHj2yzew"
+      },
+      {
+        "artist": "Iggy Azalea",
+        "title": "Black Widow (feat. Rita Ora)",
+        "youtube_url": "https://www.youtube.com/watch?v=u3u22OYqFGo"
+      },
+      {
+        "artist": "Halsey",
+        "title": "Without Me",
+        "youtube_url": "https://www.youtube.com/watch?v=ZAfAud_M_mg"
+      },
+      {
+        "artist": "The Weeknd",
+        "title": "Starboy",
+        "youtube_url": "https://www.youtube.com/watch?v=34Na4j8AVgA"
+      },
+      {
+        "artist": "City Girls",
+        "title": "Careless",
+        "youtube_url": "https://www.youtube.com/watch?v=q_5rOcx07vU"
+      },
+      {
+        "artist": "Charli XCX",
+        "title": "Von dutch",
+        "youtube_url": "https://www.youtube.com/watch?v=cwZ1L_0QLjw"
+      },
+      {
+        "artist": "Cardi B",
+        "title": "Be Careful",
+        "youtube_url": "https://www.youtube.com/watch?v=8zSRkr1nQNw"
+      },
+      {
+        "artist": "Tyla",
+        "title": "Water",
+        "youtube_url": "https://www.youtube.com/watch?v=XoiOOiuH8iI"
+      },
+      {
+        "artist": "Latto",
+        "title": "Wheelie",
+        "youtube_url": "https://www.youtube.com/watch?v=ZM_ThhRXZ9k"
+      }
+    ]
   }
 ]
