@@ -4003,5 +4003,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=axpO86pGHAM"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "songs": [
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "drivers license",
+        "youtube_url": "https://www.youtube.com/watch?v=ZmDBbnmKpqQ"
+      },
+      {
+        "artist": "Lizzo",
+        "title": "Juice",
+        "youtube_url": "https://www.youtube.com/watch?v=XaCrQL_8eMY"
+      },
+      {
+        "artist": "Cardi B",
+        "title": "Money",
+        "youtube_url": "https://www.youtube.com/watch?v=zUOh09GoQgk"
+      },
+      {
+        "artist": "Selena Gomez",
+        "title": "Lose You To Love Me",
+        "youtube_url": "https://www.youtube.com/watch?v=zlJDTxahav0"
+      },
+      {
+        "artist": "Flo Milli",
+        "title": "Conceited",
+        "youtube_url": "https://www.youtube.com/watch?v=gBxUNRemnks"
+      },
+      {
+        "artist": "Nicki Minaj",
+        "title": "Super Freaky Girl",
+        "youtube_url": "https://www.youtube.com/watch?v=j5uAR9w7LBg"
+      },
+      {
+        "artist": "Latto",
+        "title": "Big Mama",
+        "youtube_url": "https://www.youtube.com/watch?v=N79jE4q3b-M"
+      },
+      {
+        "artist": "Doja Cat",
+        "title": "Kiss Me More (feat. SZA)",
+        "youtube_url": "https://www.youtube.com/watch?v=0EVVKs6DQLo"
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Adore You",
+        "youtube_url": "https://www.youtube.com/watch?v=W1tzURKYFNs"
+      },
+      {
+        "artist": "Ariana Grande",
+        "title": "positions",
+        "youtube_url": "https://www.youtube.com/watch?v=tcYodQoapMg"
+      }
+    ]
   }
 ]
