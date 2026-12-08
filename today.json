@@ -1,57 +1,17 @@
 {
   "send": "yes",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "songs": [
     {
-      "artist": "Olivia Rodrigo",
-      "title": "drivers license",
-      "youtube_url": "https://www.youtube.com/watch?v=ZmDBbnmKpqQ"
+      "artist": "Anusorn Soisa-Ngim",
+      "title": "Present Still Perfect (2020)",
+      "youtube_url": "https://www.youtube.com/watch?v=sTnfmlXkIj8"
     },
     {
-      "artist": "Lizzo",
-      "title": "Juice",
-      "youtube_url": "https://www.youtube.com/watch?v=XaCrQL_8eMY"
-    },
-    {
-      "artist": "Cardi B",
-      "title": "Money",
-      "youtube_url": "https://www.youtube.com/watch?v=zUOh09GoQgk"
-    },
-    {
-      "artist": "Selena Gomez",
-      "title": "Lose You To Love Me",
-      "youtube_url": "https://www.youtube.com/watch?v=zlJDTxahav0"
-    },
-    {
-      "artist": "Flo Milli",
-      "title": "Conceited",
-      "youtube_url": "https://www.youtube.com/watch?v=gBxUNRemnks"
-    },
-    {
-      "artist": "Nicki Minaj",
-      "title": "Super Freaky Girl",
-      "youtube_url": "https://www.youtube.com/watch?v=j5uAR9w7LBg"
-    },
-    {
-      "artist": "Latto",
-      "title": "Big Mama",
-      "youtube_url": "https://www.youtube.com/watch?v=N79jE4q3b-M"
-    },
-    {
-      "artist": "Doja Cat",
-      "title": "Kiss Me More (feat. SZA)",
-      "youtube_url": "https://www.youtube.com/watch?v=0EVVKs6DQLo"
-    },
-    {
-      "artist": "Miley Cyrus",
-      "title": "Adore You",
-      "youtube_url": "https://www.youtube.com/watch?v=W1tzURKYFNs"
-    },
-    {
-      "artist": "Ariana Grande",
-      "title": "positions",
-      "youtube_url": "https://www.youtube.com/watch?v=tcYodQoapMg"
+      "artist": "Dwein Baltazar",
+      "title": "Hello Stranger: The Movie (2021)",
+      "youtube_url": "https://www.youtube.com/watch?v=hgj6sU_l2f4"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=ZmDBbnmKpqQ\nhttps://www.youtube.com/watch?v=XaCrQL_8eMY\nhttps://www.youtube.com/watch?v=zUOh09GoQgk\nhttps://www.youtube.com/watch?v=zlJDTxahav0\nhttps://www.youtube.com/watch?v=gBxUNRemnks\nhttps://www.youtube.com/watch?v=j5uAR9w7LBg\nhttps://www.youtube.com/watch?v=N79jE4q3b-M\nhttps://www.youtube.com/watch?v=0EVVKs6DQLo\nhttps://www.youtube.com/watch?v=W1tzURKYFNs\nhttps://www.youtube.com/watch?v=tcYodQoapMg"
+  "message": "https://www.youtube.com/watch?v=sTnfmlXkIj8\nhttps://www.youtube.com/watch?v=hgj6sU_l2f4"
 }
