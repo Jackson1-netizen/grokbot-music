@@ -4058,5 +4058,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=tcYodQoapMg"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "songs": [
+      {
+        "artist": "JT",
+        "title": "OKAY",
+        "youtube_url": "https://www.youtube.com/watch?v=lWxenIERJhg"
+      },
+      {
+        "artist": "Rihanna",
+        "title": "We Found Love (feat. Calvin Harris)",
+        "youtube_url": "https://www.youtube.com/watch?v=tg00YEETFzg"
+      },
+      {
+        "artist": "Coi Leray",
+        "title": "Players",
+        "youtube_url": "https://www.youtube.com/watch?v=5gr755jYWQU"
+      },
+      {
+        "artist": "Ellie Goulding",
+        "title": "Love Me Like You Do",
+        "youtube_url": "https://www.youtube.com/watch?v=AJtDXIazrMo"
+      },
+      {
+        "artist": "Megan Thee Stallion",
+        "title": "Mamushi (feat. Yuki Chiba)",
+        "youtube_url": "https://www.youtube.com/watch?v=OdxSbc0ap-s"
+      },
+      {
+        "artist": "GloRilla",
+        "title": "Yeah Glo!",
+        "youtube_url": "https://www.youtube.com/watch?v=voT9hOs6FZc"
+      },
+      {
+        "artist": "Ice Spice",
+        "title": "Deli",
+        "youtube_url": "https://www.youtube.com/watch?v=UqmUxkRPBS0"
+      },
+      {
+        "artist": "Britney Spears",
+        "title": "Circus",
+        "youtube_url": "https://www.youtube.com/watch?v=lVhJ_A8XUgc"
+      },
+      {
+        "artist": "Christina Aguilera",
+        "title": "Beautiful",
+        "youtube_url": "https://www.youtube.com/watch?v=eAfyFTzZDMM"
+      },
+      {
+        "artist": "Sia",
+        "title": "Chandelier",
+        "youtube_url": "https://www.youtube.com/watch?v=2vjPBrBU-TM"
+      }
+    ]
   }
 ]

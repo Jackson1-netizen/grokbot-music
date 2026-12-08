@@ -3,15 +3,55 @@
   "date": "2026-12-08",
   "songs": [
     {
-      "artist": "Anusorn Soisa-Ngim",
-      "title": "Present Still Perfect (2020)",
-      "youtube_url": "https://www.youtube.com/watch?v=sTnfmlXkIj8"
+      "artist": "JT",
+      "title": "OKAY",
+      "youtube_url": "https://www.youtube.com/watch?v=lWxenIERJhg"
     },
     {
-      "artist": "Dwein Baltazar",
-      "title": "Hello Stranger: The Movie (2021)",
-      "youtube_url": "https://www.youtube.com/watch?v=hgj6sU_l2f4"
+      "artist": "Rihanna",
+      "title": "We Found Love (feat. Calvin Harris)",
+      "youtube_url": "https://www.youtube.com/watch?v=tg00YEETFzg"
+    },
+    {
+      "artist": "Coi Leray",
+      "title": "Players",
+      "youtube_url": "https://www.youtube.com/watch?v=5gr755jYWQU"
+    },
+    {
+      "artist": "Ellie Goulding",
+      "title": "Love Me Like You Do",
+      "youtube_url": "https://www.youtube.com/watch?v=AJtDXIazrMo"
+    },
+    {
+      "artist": "Megan Thee Stallion",
+      "title": "Mamushi (feat. Yuki Chiba)",
+      "youtube_url": "https://www.youtube.com/watch?v=OdxSbc0ap-s"
+    },
+    {
+      "artist": "GloRilla",
+      "title": "Yeah Glo!",
+      "youtube_url": "https://www.youtube.com/watch?v=voT9hOs6FZc"
+    },
+    {
+      "artist": "Ice Spice",
+      "title": "Deli",
+      "youtube_url": "https://www.youtube.com/watch?v=UqmUxkRPBS0"
+    },
+    {
+      "artist": "Britney Spears",
+      "title": "Circus",
+      "youtube_url": "https://www.youtube.com/watch?v=lVhJ_A8XUgc"
+    },
+    {
+      "artist": "Christina Aguilera",
+      "title": "Beautiful",
+      "youtube_url": "https://www.youtube.com/watch?v=eAfyFTzZDMM"
+    },
+    {
+      "artist": "Sia",
+      "title": "Chandelier",
+      "youtube_url": "https://www.youtube.com/watch?v=2vjPBrBU-TM"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=sTnfmlXkIj8\nhttps://www.youtube.com/watch?v=hgj6sU_l2f4"
+  "message": "https://www.youtube.com/watch?v=lWxenIERJhg\nhttps://www.youtube.com/watch?v=tg00YEETFzg\nhttps://www.youtube.com/watch?v=5gr755jYWQU\nhttps://www.youtube.com/watch?v=AJtDXIazrMo\nhttps://www.youtube.com/watch?v=OdxSbc0ap-s\nhttps://www.youtube.com/watch?v=voT9hOs6FZc\nhttps://www.youtube.com/watch?v=UqmUxkRPBS0\nhttps://www.youtube.com/watch?v=lVhJ_A8XUgc\nhttps://www.youtube.com/watch?v=eAfyFTzZDMM\nhttps://www.youtube.com/watch?v=2vjPBrBU-TM"
 }
