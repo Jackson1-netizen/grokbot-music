@@ -4113,5 +4113,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=2vjPBrBU-TM"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "songs": [
+      {
+        "artist": "Ciara",
+        "title": "Level Up",
+        "youtube_url": "https://www.youtube.com/watch?v=Dh-ULbQmmF8"
+      },
+      {
+        "artist": "Doja Cat",
+        "title": "Need to Know",
+        "youtube_url": "https://www.youtube.com/watch?v=dI3xkL7qUAc"
+      },
+      {
+        "artist": "Lady Gaga & Ariana Grande",
+        "title": "Rain On Me",
+        "youtube_url": "https://www.youtube.com/watch?v=AoAm4om0wTs"
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Party In The U.S.A.",
+        "youtube_url": "https://www.youtube.com/watch?v=M11SvDtPBhA"
+      },
+      {
+        "artist": "Flo Milli",
+        "title": "In The Party",
+        "youtube_url": "https://www.youtube.com/watch?v=cqM0PAJaAxA"
+      },
+      {
+        "artist": "Katy Perry",
+        "title": "Roar",
+        "youtube_url": "https://www.youtube.com/watch?v=CevxZvSJLk8"
+      },
+      {
+        "artist": "Taylor Swift",
+        "title": "Shake It Off",
+        "youtube_url": "https://www.youtube.com/watch?v=nfWlot6h_JM"
+      },
+      {
+        "artist": "Adele",
+        "title": "Someone Like You",
+        "youtube_url": "https://www.youtube.com/watch?v=hLQl3WQQoQ0"
+      },
+      {
+        "artist": "Lizzo",
+        "title": "Good As Hell",
+        "youtube_url": "https://www.youtube.com/watch?v=vuq-VAiW9kw"
+      },
+      {
+        "artist": "Iggy Azalea",
+        "title": "Fancy (feat. Charli XCX)",
+        "youtube_url": "https://www.youtube.com/watch?v=O-zpOMYRi0w"
+      }
+    ]
   }
 ]
