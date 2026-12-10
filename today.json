@@ -3,15 +3,55 @@
   "date": "2026-12-10",
   "songs": [
     {
-      "artist": "Kerstin Karlhuber",
-      "title": "Fair Haven (2016)",
-      "youtube_url": "https://www.youtube.com/watch?v=t5qDFV-mUEg"
+      "artist": "Doechii ft. JT",
+      "title": "Alter Ego",
+      "youtube_url": "https://www.youtube.com/watch?v=tJkPh2vluFQ"
     },
     {
-      "artist": "Mark Weeden",
-      "title": "That Is All (2019)",
-      "youtube_url": "https://www.youtube.com/watch?v=xkNz7GvxWIQ"
+      "artist": "Cardi B",
+      "title": "Foreva",
+      "youtube_url": "https://www.youtube.com/watch?v=wDaxmHJuFgA"
+    },
+    {
+      "artist": "Britney Spears",
+      "title": "Work Bitch",
+      "youtube_url": "https://www.youtube.com/watch?v=pt8VYOfr8To"
+    },
+    {
+      "artist": "Kehlani",
+      "title": "Folded",
+      "youtube_url": "https://www.youtube.com/watch?v=KFMYx1TibeQ"
+    },
+    {
+      "artist": "SZA",
+      "title": "Snooze",
+      "youtube_url": "https://www.youtube.com/watch?v=LDY_XyxBu8A"
+    },
+    {
+      "artist": "Kaliii",
+      "title": "Area Codes",
+      "youtube_url": "https://www.youtube.com/watch?v=g3pLoVClX9M"
+    },
+    {
+      "artist": "LISA feat. Rosalía",
+      "title": "NEW WOMAN",
+      "youtube_url": "https://www.youtube.com/watch?v=UxXY_hR_wzo"
+    },
+    {
+      "artist": "Zara Larsson",
+      "title": "Ruin My Life",
+      "youtube_url": "https://www.youtube.com/watch?v=3OTjFqWcDQY"
+    },
+    {
+      "artist": "Tate McRae",
+      "title": "Revolving door",
+      "youtube_url": "https://www.youtube.com/watch?v=rwlFWWGaZ5Y"
+    },
+    {
+      "artist": "Nicki Minaj",
+      "title": "Va Va Voom (Clean)",
+      "youtube_url": "https://www.youtube.com/watch?v=v8U0Bu8a03I"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=t5qDFV-mUEg\nhttps://www.youtube.com/watch?v=xkNz7GvxWIQ"
+  "message": "https://www.youtube.com/watch?v=tJkPh2vluFQ\nhttps://www.youtube.com/watch?v=wDaxmHJuFgA\nhttps://www.youtube.com/watch?v=pt8VYOfr8To\nhttps://www.youtube.com/watch?v=KFMYx1TibeQ\nhttps://www.youtube.com/watch?v=LDY_XyxBu8A\nhttps://www.youtube.com/watch?v=g3pLoVClX9M\nhttps://www.youtube.com/watch?v=UxXY_hR_wzo\nhttps://www.youtube.com/watch?v=3OTjFqWcDQY\nhttps://www.youtube.com/watch?v=rwlFWWGaZ5Y\nhttps://www.youtube.com/watch?v=v8U0Bu8a03I"
 }

@@ -4168,5 +4168,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=O-zpOMYRi0w"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "songs": [
+      {
+        "artist": "Doechii ft. JT",
+        "title": "Alter Ego",
+        "youtube_url": "https://www.youtube.com/watch?v=tJkPh2vluFQ"
+      },
+      {
+        "artist": "Cardi B",
+        "title": "Foreva",
+        "youtube_url": "https://www.youtube.com/watch?v=wDaxmHJuFgA"
+      },
+      {
+        "artist": "Britney Spears",
+        "title": "Work Bitch",
+        "youtube_url": "https://www.youtube.com/watch?v=pt8VYOfr8To"
+      },
+      {
+        "artist": "Kehlani",
+        "title": "Folded",
+        "youtube_url": "https://www.youtube.com/watch?v=KFMYx1TibeQ"
+      },
+      {
+        "artist": "SZA",
+        "title": "Snooze",
+        "youtube_url": "https://www.youtube.com/watch?v=LDY_XyxBu8A"
+      },
+      {
+        "artist": "Kaliii",
+        "title": "Area Codes",
+        "youtube_url": "https://www.youtube.com/watch?v=g3pLoVClX9M"
+      },
+      {
+        "artist": "LISA feat. Rosalía",
+        "title": "NEW WOMAN",
+        "youtube_url": "https://www.youtube.com/watch?v=UxXY_hR_wzo"
+      },
+      {
+        "artist": "Zara Larsson",
+        "title": "Ruin My Life",
+        "youtube_url": "https://www.youtube.com/watch?v=3OTjFqWcDQY"
+      },
+      {
+        "artist": "Tate McRae",
+        "title": "Revolving door",
+        "youtube_url": "https://www.youtube.com/watch?v=rwlFWWGaZ5Y"
+      },
+      {
+        "artist": "Nicki Minaj",
+        "title": "Va Va Voom (Clean)",
+        "youtube_url": "https://www.youtube.com/watch?v=v8U0Bu8a03I"
+      }
+    ]
   }
 ]
