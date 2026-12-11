@@ -4223,5 +4223,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=v8U0Bu8a03I"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "songs": [
+      {
+        "artist": "Post Malone",
+        "title": "Circles",
+        "youtube_url": "https://www.youtube.com/watch?v=wXhTHyIgQ_U"
+      },
+      {
+        "artist": "Wiz Khalifa ft. Charlie Puth",
+        "title": "See You Again",
+        "youtube_url": "https://www.youtube.com/watch?v=RgKAFK5djSk"
+      },
+      {
+        "artist": "The Weeknd",
+        "title": "Blinding Lights",
+        "youtube_url": "https://www.youtube.com/watch?v=4NRXx6U8ABQ"
+      },
+      {
+        "artist": "Maroon 5",
+        "title": "Memories",
+        "youtube_url": "https://www.youtube.com/watch?v=SlPhMPnQ58k"
+      },
+      {
+        "artist": "Beyoncé",
+        "title": "Halo",
+        "youtube_url": "https://www.youtube.com/watch?v=bnVUHWCynig"
+      },
+      {
+        "artist": "Bruno Mars",
+        "title": "Just The Way You Are",
+        "youtube_url": "https://www.youtube.com/watch?v=LjhCEhWiKXk"
+      },
+      {
+        "artist": "Shakira ft. Wyclef Jean",
+        "title": "Hips Don't Lie",
+        "youtube_url": "https://www.youtube.com/watch?v=DUT5rEU6pqM"
+      },
+      {
+        "artist": "Katy Perry ft. Juicy J",
+        "title": "Dark Horse",
+        "youtube_url": "https://www.youtube.com/watch?v=0KSOMA3QBU0"
+      },
+      {
+        "artist": "Drake",
+        "title": "Hotline Bling",
+        "youtube_url": "https://www.youtube.com/watch?v=uxpDa-c-4Mc"
+      },
+      {
+        "artist": "Justin Bieber",
+        "title": "Sorry",
+        "youtube_url": "https://www.youtube.com/watch?v=fRh_vgS2dFE"
+      }
+    ]
   }
 ]
