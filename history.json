@@ -4278,5 +4278,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=fRh_vgS2dFE"
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "songs": [
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Since U Been Gone",
+        "youtube_url": "https://www.youtube.com/watch?v=R7UrFYvl5TE"
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Only Girl (In The World)",
+        "youtube_url": "https://www.youtube.com/watch?v=pa14VNsdSYM"
+      },
+      {
+        "artist": "Eve",
+        "title": "Tambourine",
+        "youtube_url": "https://www.youtube.com/watch?v=sWUV71G5W8g"
+      },
+      {
+        "artist": "Missy Elliott",
+        "title": "Work It",
+        "youtube_url": "https://www.youtube.com/watch?v=cjIvu7e6Wq8"
+      },
+      {
+        "artist": "Taylor Swift",
+        "title": "Wildest Dreams",
+        "youtube_url": "https://www.youtube.com/watch?v=IdneKLhsWOQ"
+      },
+      {
+        "artist": "Meghan Trainor",
+        "title": "All About That Bass",
+        "youtube_url": "https://www.youtube.com/watch?v=7PCkvCPvDXk"
+      },
+      {
+        "artist": "Megan Thee Stallion",
+        "title": "Big Ole Freak",
+        "youtube_url": "https://www.youtube.com/watch?v=oBYf6gpVvRA"
+      },
+      {
+        "artist": "Kesha",
+        "title": "Die Young",
+        "youtube_url": "https://www.youtube.com/watch?v=NOubzHCUt48"
+      },
+      {
+        "artist": "Camila Cabello",
+        "title": "Liar",
+        "youtube_url": "https://www.youtube.com/watch?v=KsDZix4ZSlU"
+      },
+      {
+        "artist": "Selena Gomez",
+        "title": "Same Old Love",
+        "youtube_url": "https://www.youtube.com/watch?v=9h30Bx4Klxg"
+      }
+    ]
   }
 ]
