@@ -1,57 +1,17 @@
 {
   "send": "yes",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "songs": [
     {
-      "artist": "Post Malone",
-      "title": "Circles",
-      "youtube_url": "https://www.youtube.com/watch?v=wXhTHyIgQ_U"
+      "artist": "Matthew Chess",
+      "title": "Like and Follow (2026)",
+      "youtube_url": "https://www.youtube.com/watch?v=wf2ihxmVI7c"
     },
     {
-      "artist": "Wiz Khalifa ft. Charlie Puth",
-      "title": "See You Again",
-      "youtube_url": "https://www.youtube.com/watch?v=RgKAFK5djSk"
-    },
-    {
-      "artist": "The Weeknd",
-      "title": "Blinding Lights",
-      "youtube_url": "https://www.youtube.com/watch?v=4NRXx6U8ABQ"
-    },
-    {
-      "artist": "Maroon 5",
-      "title": "Memories",
-      "youtube_url": "https://www.youtube.com/watch?v=SlPhMPnQ58k"
-    },
-    {
-      "artist": "Beyoncé",
-      "title": "Halo",
-      "youtube_url": "https://www.youtube.com/watch?v=bnVUHWCynig"
-    },
-    {
-      "artist": "Bruno Mars",
-      "title": "Just The Way You Are",
-      "youtube_url": "https://www.youtube.com/watch?v=LjhCEhWiKXk"
-    },
-    {
-      "artist": "Shakira ft. Wyclef Jean",
-      "title": "Hips Don't Lie",
-      "youtube_url": "https://www.youtube.com/watch?v=DUT5rEU6pqM"
-    },
-    {
-      "artist": "Katy Perry ft. Juicy J",
-      "title": "Dark Horse",
-      "youtube_url": "https://www.youtube.com/watch?v=0KSOMA3QBU0"
-    },
-    {
-      "artist": "Drake",
-      "title": "Hotline Bling",
-      "youtube_url": "https://www.youtube.com/watch?v=uxpDa-c-4Mc"
-    },
-    {
-      "artist": "Justin Bieber",
-      "title": "Sorry",
-      "youtube_url": "https://www.youtube.com/watch?v=fRh_vgS2dFE"
+      "artist": "Jay Arnold",
+      "title": "Shoulder Dance (2023)",
+      "youtube_url": "https://www.youtube.com/watch?v=F1765cE2qwA"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=wXhTHyIgQ_U\nhttps://www.youtube.com/watch?v=RgKAFK5djSk\nhttps://www.youtube.com/watch?v=4NRXx6U8ABQ\nhttps://www.youtube.com/watch?v=SlPhMPnQ58k\nhttps://www.youtube.com/watch?v=bnVUHWCynig\nhttps://www.youtube.com/watch?v=LjhCEhWiKXk\nhttps://www.youtube.com/watch?v=DUT5rEU6pqM\nhttps://www.youtube.com/watch?v=0KSOMA3QBU0\nhttps://www.youtube.com/watch?v=uxpDa-c-4Mc\nhttps://www.youtube.com/watch?v=fRh_vgS2dFE"
+  "message": "https://www.youtube.com/watch?v=wf2ihxmVI7c\nhttps://www.youtube.com/watch?v=F1765cE2qwA"
 }
