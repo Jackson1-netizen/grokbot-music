@@ -4388,5 +4388,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=suAR1PYFNYA"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "songs": [
+      {
+        "artist": "Doja Cat",
+        "title": "Streets",
+        "youtube_url": "https://www.youtube.com/watch?v=jJdlgKzVsnI"
+      },
+      {
+        "artist": "Latto",
+        "title": "Put It On Da Floor",
+        "youtube_url": "https://www.youtube.com/watch?v=D66AyMOVmzE"
+      },
+      {
+        "artist": "Alicia Keys",
+        "title": "No One",
+        "youtube_url": "https://www.youtube.com/watch?v=rywUS-ohqeE"
+      },
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "deja vu",
+        "youtube_url": "https://www.youtube.com/watch?v=cii6ruuycQA"
+      },
+      {
+        "artist": "Sabrina Carpenter",
+        "title": "Taste",
+        "youtube_url": "https://www.youtube.com/watch?v=KEG7b851Ric"
+      },
+      {
+        "artist": "Iggy Azalea",
+        "title": "Work",
+        "youtube_url": "https://www.youtube.com/watch?v=_zR6ROjoOX0"
+      },
+      {
+        "artist": "Harry Styles",
+        "title": "Watermelon Sugar",
+        "youtube_url": "https://www.youtube.com/watch?v=E07s5ZYygMg"
+      },
+      {
+        "artist": "Demi Lovato",
+        "title": "Sorry Not Sorry",
+        "youtube_url": "https://www.youtube.com/watch?v=-MsvER1dpjM"
+      },
+      {
+        "artist": "GloRilla",
+        "title": "TGIF",
+        "youtube_url": "https://www.youtube.com/watch?v=zP6eqCOM7tk"
+      },
+      {
+        "artist": "Cardi B ft. Kehlani",
+        "title": "Ring",
+        "youtube_url": "https://www.youtube.com/watch?v=kcRWyLMVrFM"
+      }
+    ]
   }
 ]
