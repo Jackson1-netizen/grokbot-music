@@ -1,1 +1,57 @@
-{"send":"yes","date":"2026-12-16","songs":[{"artist":"Ray Yeung","title":"Front Cover (2015)","youtube_url":"https://www.youtube.com/watch?v=H4nibmEbuQ8"},{"artist":"Sarawut Wichiensarn","title":"Red Wine in the Dark (2015)","youtube_url":"https://www.youtube.com/watch?v=eJJM9hchyBQ"}],"message":"https://www.youtube.com/watch?v=H4nibmEbuQ8\nhttps://www.youtube.com/watch?v=eJJM9hchyBQ"}
+{
+  "send": "yes",
+  "date": "2026-12-16",
+  "songs": [
+    {
+      "artist": "Billie Eilish",
+      "title": "Happier Than Ever",
+      "youtube_url": "https://www.youtube.com/watch?v=5GJWxDKyk3A"
+    },
+    {
+      "artist": "Latto",
+      "title": "Sunday Service",
+      "youtube_url": "https://www.youtube.com/watch?v=skTA4ZkRlyQ"
+    },
+    {
+      "artist": "Dua Lipa",
+      "title": "Break My Heart",
+      "youtube_url": "https://www.youtube.com/watch?v=Nj2U6rhnucI"
+    },
+    {
+      "artist": "Cardi B ft. Kanye West & Lil Durk",
+      "title": "Hot Shit",
+      "youtube_url": "https://www.youtube.com/watch?v=vjbBaai9ZA8"
+    },
+    {
+      "artist": "Ava Max",
+      "title": "Kings & Queens",
+      "youtube_url": "https://www.youtube.com/watch?v=jH1RNk8954Q"
+    },
+    {
+      "artist": "Kesha",
+      "title": "Praying",
+      "youtube_url": "https://www.youtube.com/watch?v=v-Dur3uXXCQ"
+    },
+    {
+      "artist": "Lizzo",
+      "title": "2 Be Loved (Am I Ready)",
+      "youtube_url": "https://www.youtube.com/watch?v=krdQLzzAeZU"
+    },
+    {
+      "artist": "Doja Cat",
+      "title": "Agora Hills",
+      "youtube_url": "https://www.youtube.com/watch?v=0c66ksfigtU"
+    },
+    {
+      "artist": "Adele",
+      "title": "Rolling in the Deep",
+      "youtube_url": "https://www.youtube.com/watch?v=rYEDA3JcQqw"
+    },
+    {
+      "artist": "City Girls",
+      "title": "Twerkulator",
+      "youtube_url": "https://www.youtube.com/watch?v=62-iVogg5jA"
+    }
+  ],
+  "message": "https://www.youtube.com/watch?v=5GJWxDKyk3A\nhttps://www.youtube.com/watch?v=skTA4ZkRlyQ\nhttps://www.youtube.com/watch?v=Nj2U6rhnucI\nhttps://www.youtube.com/watch?v=vjbBaai9ZA8\nhttps://www.youtube.com/watch?v=jH1RNk8954Q\nhttps://www.youtube.com/watch?v=v-Dur3uXXCQ\nhttps://www.youtube.com/watch?v=krdQLzzAeZU\nhttps://www.youtube.com/watch?v=0c66ksfigtU\nhttps://www.youtube.com/watch?v=rYEDA3JcQqw\nhttps://www.youtube.com/watch?v=62-iVogg5jA"
+}

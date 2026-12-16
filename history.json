@@ -4498,5 +4498,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=uLK2r3sG4lE"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "songs": [
+      {
+        "artist": "Billie Eilish",
+        "title": "Happier Than Ever",
+        "youtube_url": "https://www.youtube.com/watch?v=5GJWxDKyk3A"
+      },
+      {
+        "artist": "Latto",
+        "title": "Sunday Service",
+        "youtube_url": "https://www.youtube.com/watch?v=skTA4ZkRlyQ"
+      },
+      {
+        "artist": "Dua Lipa",
+        "title": "Break My Heart",
+        "youtube_url": "https://www.youtube.com/watch?v=Nj2U6rhnucI"
+      },
+      {
+        "artist": "Cardi B ft. Kanye West & Lil Durk",
+        "title": "Hot Shit",
+        "youtube_url": "https://www.youtube.com/watch?v=vjbBaai9ZA8"
+      },
+      {
+        "artist": "Ava Max",
+        "title": "Kings & Queens",
+        "youtube_url": "https://www.youtube.com/watch?v=jH1RNk8954Q"
+      },
+      {
+        "artist": "Kesha",
+        "title": "Praying",
+        "youtube_url": "https://www.youtube.com/watch?v=v-Dur3uXXCQ"
+      },
+      {
+        "artist": "Lizzo",
+        "title": "2 Be Loved (Am I Ready)",
+        "youtube_url": "https://www.youtube.com/watch?v=krdQLzzAeZU"
+      },
+      {
+        "artist": "Doja Cat",
+        "title": "Agora Hills",
+        "youtube_url": "https://www.youtube.com/watch?v=0c66ksfigtU"
+      },
+      {
+        "artist": "Adele",
+        "title": "Rolling in the Deep",
+        "youtube_url": "https://www.youtube.com/watch?v=rYEDA3JcQqw"
+      },
+      {
+        "artist": "City Girls",
+        "title": "Twerkulator",
+        "youtube_url": "https://www.youtube.com/watch?v=62-iVogg5jA"
+      }
+    ]
   }
 ]
