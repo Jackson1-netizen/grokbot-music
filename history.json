@@ -4553,5 +4553,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=62-iVogg5jA"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "songs": [
+      {
+        "artist": "Taylor Swift",
+        "title": "Blank Space",
+        "youtube_url": "https://www.youtube.com/watch?v=e-ORhEE9VVg"
+      },
+      {
+        "artist": "Nicki Minaj",
+        "title": "Pills N Potions",
+        "youtube_url": "https://www.youtube.com/watch?v=f7ld-3nZUxA"
+      },
+      {
+        "artist": "Demi Lovato",
+        "title": "Cool for the Summer",
+        "youtube_url": "https://www.youtube.com/watch?v=il9nqWw9W3Y"
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Rude Boy",
+        "youtube_url": "https://www.youtube.com/watch?v=e82VE8UtW8A"
+      },
+      {
+        "artist": "Megan Thee Stallion",
+        "title": "Captain Hook",
+        "youtube_url": "https://www.youtube.com/watch?v=n5LWsc-qCdA"
+      },
+      {
+        "artist": "Saweetie ft. G-Eazy & Rich The Kid",
+        "title": "Up Now",
+        "youtube_url": "https://www.youtube.com/watch?v=h0ipGRw1Ev4"
+      },
+      {
+        "artist": "Flo Milli",
+        "title": "Beef FloMix",
+        "youtube_url": "https://www.youtube.com/watch?v=tD77ZpJrLuw"
+      },
+      {
+        "artist": "Ariana Grande ft. Iggy Azalea",
+        "title": "Problem",
+        "youtube_url": "https://www.youtube.com/watch?v=iS1g8G_njx8"
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Malibu",
+        "youtube_url": "https://www.youtube.com/watch?v=8j9zMok6two"
+      },
+      {
+        "artist": "Beyoncé",
+        "title": "Formation",
+        "youtube_url": "https://www.youtube.com/watch?v=WDZJPJV__bQ"
+      }
+    ]
   }
 ]
