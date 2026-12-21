@@ -4773,5 +4773,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=tD4HCZe-tew"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "songs": [
+      {
+        "artist": "Eve ft. Gwen Stefani",
+        "title": "Let Me Blow Ya Mind",
+        "youtube_url": "https://www.youtube.com/watch?v=Wt88GMJmVk0"
+      },
+      {
+        "artist": "Doechii",
+        "title": "DENIAL IS A RIVER",
+        "youtube_url": "https://www.youtube.com/watch?v=F0cdbR5ognY"
+      },
+      {
+        "artist": "Lady Gaga",
+        "title": "Alejandro",
+        "youtube_url": "https://www.youtube.com/watch?v=niqrrmev4mA"
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Can't Be Tamed",
+        "youtube_url": "https://www.youtube.com/watch?v=sjSG6z_13-Q"
+      },
+      {
+        "artist": "Megan Thee Stallion",
+        "title": "Plan B",
+        "youtube_url": "https://www.youtube.com/watch?v=qQuQ8zDxGh0"
+      },
+      {
+        "artist": "Nicki Minaj",
+        "title": "Your Love",
+        "youtube_url": "https://www.youtube.com/watch?v=pSFyrrhKj1Q"
+      },
+      {
+        "artist": "Adele",
+        "title": "Hello",
+        "youtube_url": "https://www.youtube.com/watch?v=YQHsXMglC9A"
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Where Have You Been",
+        "youtube_url": "https://www.youtube.com/watch?v=HBxt_v0WF6Y"
+      },
+      {
+        "artist": "Lil Nas X",
+        "title": "INDUSTRY BABY",
+        "youtube_url": "https://www.youtube.com/watch?v=UTHLKHL_whs"
+      },
+      {
+        "artist": "Tate McRae",
+        "title": "you broke me first",
+        "youtube_url": "https://www.youtube.com/watch?v=AG-erEMhumc"
+      }
+    ]
   }
 ]
