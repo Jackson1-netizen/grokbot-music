@@ -4828,5 +4828,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=AG-erEMhumc"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "songs": [
+      {
+        "artist": "Beyoncé",
+        "title": "If I Were A Boy",
+        "youtube_url": "https://www.youtube.com/watch?v=AWpsOqh8q0M"
+      },
+      {
+        "artist": "Ariana Grande",
+        "title": "the boy is mine",
+        "youtube_url": "https://www.youtube.com/watch?v=KwRxeZ9Ro24"
+      },
+      {
+        "artist": "Dua Lipa",
+        "title": "We're Good",
+        "youtube_url": "https://www.youtube.com/watch?v=jr47YisIsz8"
+      },
+      {
+        "artist": "Latto ft. Doja Cat",
+        "title": "Okayyy",
+        "youtube_url": "https://www.youtube.com/watch?v=TTRCk8UROwU"
+      },
+      {
+        "artist": "Saweetie",
+        "title": "NANi",
+        "youtube_url": "https://www.youtube.com/watch?v=WMxovx36ctQ"
+      },
+      {
+        "artist": "Ice Spice",
+        "title": "No Clarity",
+        "youtube_url": "https://www.youtube.com/watch?v=U77JyALAfk0"
+      },
+      {
+        "artist": "GloRilla",
+        "title": "Typa",
+        "youtube_url": "https://www.youtube.com/watch?v=Msi7QP9BdPw"
+      },
+      {
+        "artist": "Tyla",
+        "title": "THAT GIRL",
+        "youtube_url": "https://www.youtube.com/watch?v=yT_AfrHbAyA"
+      },
+      {
+        "artist": "Cardi B & Bruno Mars",
+        "title": "Please Me",
+        "youtube_url": "https://www.youtube.com/watch?v=3y-O-4IL-PU"
+      },
+      {
+        "artist": "Taylor Swift",
+        "title": "Delicate",
+        "youtube_url": "https://www.youtube.com/watch?v=tCXGJQYZ9JA"
+      }
+    ]
   }
 ]
