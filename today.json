@@ -1,57 +1,17 @@
 {
   "send": "yes",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "songs": [
     {
-      "artist": "Beyoncé",
-      "title": "If I Were A Boy",
-      "youtube_url": "https://www.youtube.com/watch?v=AWpsOqh8q0M"
+      "artist": "Takeshi Yokoi",
+      "title": "Seven Days: Monday - Thursday (2015)",
+      "youtube_url": "https://www.youtube.com/watch?v=yPEK1iaZpZM"
     },
     {
-      "artist": "Ariana Grande",
-      "title": "the boy is mine",
-      "youtube_url": "https://www.youtube.com/watch?v=KwRxeZ9Ro24"
-    },
-    {
-      "artist": "Dua Lipa",
-      "title": "We're Good",
-      "youtube_url": "https://www.youtube.com/watch?v=jr47YisIsz8"
-    },
-    {
-      "artist": "Latto ft. Doja Cat",
-      "title": "Okayyy",
-      "youtube_url": "https://www.youtube.com/watch?v=TTRCk8UROwU"
-    },
-    {
-      "artist": "Saweetie",
-      "title": "NANi",
-      "youtube_url": "https://www.youtube.com/watch?v=WMxovx36ctQ"
-    },
-    {
-      "artist": "Ice Spice",
-      "title": "No Clarity",
-      "youtube_url": "https://www.youtube.com/watch?v=U77JyALAfk0"
-    },
-    {
-      "artist": "GloRilla",
-      "title": "Typa",
-      "youtube_url": "https://www.youtube.com/watch?v=Msi7QP9BdPw"
-    },
-    {
-      "artist": "Tyla",
-      "title": "THAT GIRL",
-      "youtube_url": "https://www.youtube.com/watch?v=yT_AfrHbAyA"
-    },
-    {
-      "artist": "Cardi B & Bruno Mars",
-      "title": "Please Me",
-      "youtube_url": "https://www.youtube.com/watch?v=3y-O-4IL-PU"
-    },
-    {
-      "artist": "Taylor Swift",
-      "title": "Delicate",
-      "youtube_url": "https://www.youtube.com/watch?v=tCXGJQYZ9JA"
+      "artist": "Hikaru Okita",
+      "title": "Love Place: The Pattern of Happiness (2013)",
+      "youtube_url": "https://www.youtube.com/watch?v=zJJ4Bg9ChuE"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=AWpsOqh8q0M\nhttps://www.youtube.com/watch?v=KwRxeZ9Ro24\nhttps://www.youtube.com/watch?v=jr47YisIsz8\nhttps://www.youtube.com/watch?v=TTRCk8UROwU\nhttps://www.youtube.com/watch?v=WMxovx36ctQ\nhttps://www.youtube.com/watch?v=U77JyALAfk0\nhttps://www.youtube.com/watch?v=Msi7QP9BdPw\nhttps://www.youtube.com/watch?v=yT_AfrHbAyA\nhttps://www.youtube.com/watch?v=3y-O-4IL-PU\nhttps://www.youtube.com/watch?v=tCXGJQYZ9JA"
+  "message": "https://www.youtube.com/watch?v=yPEK1iaZpZM\nhttps://www.youtube.com/watch?v=zJJ4Bg9ChuE"
 }
