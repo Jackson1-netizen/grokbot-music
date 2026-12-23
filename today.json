@@ -3,15 +3,55 @@
   "date": "2026-12-23",
   "songs": [
     {
-      "artist": "Takeshi Yokoi",
-      "title": "Seven Days: Monday - Thursday (2015)",
-      "youtube_url": "https://www.youtube.com/watch?v=yPEK1iaZpZM"
+      "artist": "Lady Gaga",
+      "title": "Stupid Love",
+      "youtube_url": "https://www.youtube.com/watch?v=5L6xyaeiV58"
     },
     {
-      "artist": "Hikaru Okita",
-      "title": "Love Place: The Pattern of Happiness (2013)",
-      "youtube_url": "https://www.youtube.com/watch?v=zJJ4Bg9ChuE"
+      "artist": "Flo Milli",
+      "title": "Like That Bitch",
+      "youtube_url": "https://www.youtube.com/watch?v=76e_EbDbFhE"
+    },
+    {
+      "artist": "Megan Thee Stallion",
+      "title": "Realer",
+      "youtube_url": "https://www.youtube.com/watch?v=6BlWUh_iOKk"
+    },
+    {
+      "artist": "Coi Leray & Nicki Minaj",
+      "title": "Blick Blick!",
+      "youtube_url": "https://www.youtube.com/watch?v=1N1RwMOcjks"
+    },
+    {
+      "artist": "Sia",
+      "title": "Cheap Thrills",
+      "youtube_url": "https://www.youtube.com/watch?v=31crA53Dgu0"
+    },
+    {
+      "artist": "SZA",
+      "title": "Nobody Gets Me",
+      "youtube_url": "https://www.youtube.com/watch?v=NNd_ufPG3x4"
+    },
+    {
+      "artist": "Sabrina Carpenter",
+      "title": "Skin",
+      "youtube_url": "https://www.youtube.com/watch?v=CA9E4HHHbRk"
+    },
+    {
+      "artist": "P!nk",
+      "title": "So What",
+      "youtube_url": "https://www.youtube.com/watch?v=FJfFZqTlWrQ"
+    },
+    {
+      "artist": "City Girls",
+      "title": "I Need A Thug",
+      "youtube_url": "https://www.youtube.com/watch?v=r_d9bHw1N7Y"
+    },
+    {
+      "artist": "Miley Cyrus",
+      "title": "Slide Away",
+      "youtube_url": "https://www.youtube.com/watch?v=rrvFv6j3-sM"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=yPEK1iaZpZM\nhttps://www.youtube.com/watch?v=zJJ4Bg9ChuE"
+  "message": "https://www.youtube.com/watch?v=5L6xyaeiV58\nhttps://www.youtube.com/watch?v=76e_EbDbFhE\nhttps://www.youtube.com/watch?v=6BlWUh_iOKk\nhttps://www.youtube.com/watch?v=1N1RwMOcjks\nhttps://www.youtube.com/watch?v=31crA53Dgu0\nhttps://www.youtube.com/watch?v=NNd_ufPG3x4\nhttps://www.youtube.com/watch?v=CA9E4HHHbRk\nhttps://www.youtube.com/watch?v=FJfFZqTlWrQ\nhttps://www.youtube.com/watch?v=r_d9bHw1N7Y\nhttps://www.youtube.com/watch?v=rrvFv6j3-sM"
 }
