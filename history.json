@@ -4938,5 +4938,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=rrvFv6j3-sM"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "songs": [
+      {
+        "artist": "Lizzo ft. Cardi B",
+        "title": "Rumors",
+        "youtube_url": "https://www.youtube.com/watch?v=4P9XUrniiK4"
+      },
+      {
+        "artist": "Beyoncé",
+        "title": "Love On Top",
+        "youtube_url": "https://www.youtube.com/watch?v=Ob7vObnFUJc"
+      },
+      {
+        "artist": "Taylor Swift",
+        "title": "Style",
+        "youtube_url": "https://www.youtube.com/watch?v=-CmadmM5cOk"
+      },
+      {
+        "artist": "Rihanna",
+        "title": "S&M",
+        "youtube_url": "https://www.youtube.com/watch?v=KdS6HFQ_LUc"
+      },
+      {
+        "artist": "LISA",
+        "title": "MONEY",
+        "youtube_url": "https://www.youtube.com/watch?v=dNCWe_6HAM8"
+      },
+      {
+        "artist": "Offset ft. Cardi B",
+        "title": "Clout",
+        "youtube_url": "https://www.youtube.com/watch?v=mt2zvsvkKKo"
+      },
+      {
+        "artist": "Ariana Grande",
+        "title": "Dangerous Woman",
+        "youtube_url": "https://www.youtube.com/watch?v=9WbCfHutDSE"
+      },
+      {
+        "artist": "Katy Perry",
+        "title": "Wide Awake",
+        "youtube_url": "https://www.youtube.com/watch?v=k0BWlvnBmIE"
+      },
+      {
+        "artist": "Latto ft. Ice Spice",
+        "title": "GYATT",
+        "youtube_url": "https://www.youtube.com/watch?v=h1SdotpjkTU"
+      },
+      {
+        "artist": "Doja Cat",
+        "title": "Vegas",
+        "youtube_url": "https://www.youtube.com/watch?v=QZp2biJul1c"
+      }
+    ]
   }
 ]
