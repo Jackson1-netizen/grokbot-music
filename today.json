@@ -3,15 +3,55 @@
   "date": "2026-12-26",
   "songs": [
     {
-      "artist": "Jennifer Gerber",
-      "title": "The Revival (2017)",
-      "youtube_url": "https://www.youtube.com/watch?v=7Z6Xj5UB9Js"
+      "artist": "Coi Leray ft. Gunna",
+      "title": "Slide",
+      "youtube_url": "https://www.youtube.com/watch?v=k14gCusW9j4"
     },
     {
-      "artist": "Patrick McGuinn",
-      "title": "Leather (2013)",
-      "youtube_url": "https://www.youtube.com/watch?v=W0dMb5At2QA"
+      "artist": "Camila Cabello",
+      "title": "Don't Go Yet",
+      "youtube_url": "https://www.youtube.com/watch?v=0Kx3sobEBFE"
+    },
+    {
+      "artist": "BIA",
+      "title": "HOLLYWOOD",
+      "youtube_url": "https://www.youtube.com/watch?v=LiIru76XGnI"
+    },
+    {
+      "artist": "Sabrina Carpenter",
+      "title": "Manchild",
+      "youtube_url": "https://www.youtube.com/watch?v=aSugSGCC12I"
+    },
+    {
+      "artist": "Kelly Clarkson",
+      "title": "Because of You",
+      "youtube_url": "https://www.youtube.com/watch?v=Ra-Om7UMSJc"
+    },
+    {
+      "artist": "Britney Spears",
+      "title": "Womanizer",
+      "youtube_url": "https://www.youtube.com/watch?v=rMqayQ-U74s"
+    },
+    {
+      "artist": "Christina Aguilera",
+      "title": "Hurt",
+      "youtube_url": "https://www.youtube.com/watch?v=wwCykGDEp7M"
+    },
+    {
+      "artist": "Cardi B ft. 21 Savage",
+      "title": "Bartier Cardi",
+      "youtube_url": "https://www.youtube.com/watch?v=hXnMSaK6C2w"
+    },
+    {
+      "artist": "Doja Cat ft. Gucci Mane",
+      "title": "Like That",
+      "youtube_url": "https://www.youtube.com/watch?v=XEJLuJyxLDE"
+    },
+    {
+      "artist": "Ariana Grande",
+      "title": "yes, and?",
+      "youtube_url": "https://www.youtube.com/watch?v=eB6txyhHFG4"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=7Z6Xj5UB9Js\nhttps://www.youtube.com/watch?v=W0dMb5At2QA"
+  "message": "https://www.youtube.com/watch?v=k14gCusW9j4\nhttps://www.youtube.com/watch?v=0Kx3sobEBFE\nhttps://www.youtube.com/watch?v=LiIru76XGnI\nhttps://www.youtube.com/watch?v=aSugSGCC12I\nhttps://www.youtube.com/watch?v=Ra-Om7UMSJc\nhttps://www.youtube.com/watch?v=rMqayQ-U74s\nhttps://www.youtube.com/watch?v=wwCykGDEp7M\nhttps://www.youtube.com/watch?v=hXnMSaK6C2w\nhttps://www.youtube.com/watch?v=XEJLuJyxLDE\nhttps://www.youtube.com/watch?v=eB6txyhHFG4"
 }
