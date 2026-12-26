@@ -1,57 +1,17 @@
 {
   "send": "yes",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "songs": [
     {
-      "artist": "Demi Lovato",
-      "title": "Confident",
-      "youtube_url": "https://www.youtube.com/watch?v=cwLRQn61oUY"
+      "artist": "Jennifer Gerber",
+      "title": "The Revival (2017)",
+      "youtube_url": "https://www.youtube.com/watch?v=7Z6Xj5UB9Js"
     },
     {
-      "artist": "Iggy Azalea ft. T.I.",
-      "title": "Change Your Life",
-      "youtube_url": "https://www.youtube.com/watch?v=rre0sFHlfBc"
-    },
-    {
-      "artist": "P!nk ft. Nate Ruess",
-      "title": "Just Give Me a Reason",
-      "youtube_url": "https://www.youtube.com/watch?v=OpQFFLBMEPI"
-    },
-    {
-      "artist": "Miley Cyrus",
-      "title": "Mother's Daughter",
-      "youtube_url": "https://www.youtube.com/watch?v=7T2RonyJ_Ts"
-    },
-    {
-      "artist": "Nicki Minaj",
-      "title": "Right Thru Me",
-      "youtube_url": "https://www.youtube.com/watch?v=5FJO6b8GL3M"
-    },
-    {
-      "artist": "Megan Thee Stallion",
-      "title": "HISS",
-      "youtube_url": "https://www.youtube.com/watch?v=XVgCLQ_JQfU"
-    },
-    {
-      "artist": "GloRilla ft. Sexyy Red",
-      "title": "WHATCHU KNO ABOUT ME",
-      "youtube_url": "https://www.youtube.com/watch?v=Py9S2bD0RZQ"
-    },
-    {
-      "artist": "Lady Gaga",
-      "title": "Abracadabra",
-      "youtube_url": "https://www.youtube.com/watch?v=vBynw9Isr28"
-    },
-    {
-      "artist": "Saweetie ft. H.E.R.",
-      "title": "Closer",
-      "youtube_url": "https://www.youtube.com/watch?v=ALO5efsHHQA"
-    },
-    {
-      "artist": "Selena Gomez",
-      "title": "Hands To Myself",
-      "youtube_url": "https://www.youtube.com/watch?v=FMlcn-_jpWY"
+      "artist": "Patrick McGuinn",
+      "title": "Leather (2013)",
+      "youtube_url": "https://www.youtube.com/watch?v=W0dMb5At2QA"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=cwLRQn61oUY\nhttps://www.youtube.com/watch?v=rre0sFHlfBc\nhttps://www.youtube.com/watch?v=OpQFFLBMEPI\nhttps://www.youtube.com/watch?v=7T2RonyJ_Ts\nhttps://www.youtube.com/watch?v=5FJO6b8GL3M\nhttps://www.youtube.com/watch?v=XVgCLQ_JQfU\nhttps://www.youtube.com/watch?v=Py9S2bD0RZQ\nhttps://www.youtube.com/watch?v=vBynw9Isr28\nhttps://www.youtube.com/watch?v=ALO5efsHHQA\nhttps://www.youtube.com/watch?v=FMlcn-_jpWY"
+  "message": "https://www.youtube.com/watch?v=7Z6Xj5UB9Js\nhttps://www.youtube.com/watch?v=W0dMb5At2QA"
 }
