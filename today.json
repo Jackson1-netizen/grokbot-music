@@ -3,15 +3,55 @@
   "date": "2026-12-27",
   "songs": [
     {
-      "artist": "Bhandit Thongdee",
-      "title": "After Sundown (2023)",
-      "youtube_url": "https://www.youtube.com/watch?v=CfgwDxrU4sw"
+      "artist": "Lady Gaga, Bruno Mars",
+      "title": "Die With A Smile",
+      "youtube_url": "https://www.youtube.com/watch?v=kPa7bsKwL-c"
     },
     {
-      "artist": "Anthony J. Caruso",
-      "title": "Brotherly Love (2017)",
-      "youtube_url": "https://www.youtube.com/watch?v=o6dNSYJHsm4"
+      "artist": "P!nk",
+      "title": "What About Us",
+      "youtube_url": "https://www.youtube.com/watch?v=ClU3fctbGls"
+    },
+    {
+      "artist": "Nicki Minaj",
+      "title": "The Night Is Still Young",
+      "youtube_url": "https://www.youtube.com/watch?v=IvN5h9BE444"
+    },
+    {
+      "artist": "Latto",
+      "title": "Somebody",
+      "youtube_url": "https://www.youtube.com/watch?v=qB7kLilZWwg"
+    },
+    {
+      "artist": "Iggy Azalea",
+      "title": "Bounce",
+      "youtube_url": "https://www.youtube.com/watch?v=cI1A405jBqg"
+    },
+    {
+      "artist": "Doechii",
+      "title": "NISSAN ALTIMA",
+      "youtube_url": "https://www.youtube.com/watch?v=iGbeZNqklic"
+    },
+    {
+      "artist": "Halsey",
+      "title": "Bad At Love",
+      "youtube_url": "https://www.youtube.com/watch?v=xdYFuCp3m9k"
+    },
+    {
+      "artist": "GloRilla, Megan Thee Stallion",
+      "title": "Wanna Be",
+      "youtube_url": "https://www.youtube.com/watch?v=BT_83vSP1es"
+    },
+    {
+      "artist": "Miley Cyrus",
+      "title": "End of the World",
+      "youtube_url": "https://www.youtube.com/watch?v=CXBFU97X61I"
+    },
+    {
+      "artist": "Dua Lipa",
+      "title": "Love Again",
+      "youtube_url": "https://www.youtube.com/watch?v=BC19kwABFwc"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=CfgwDxrU4sw\nhttps://www.youtube.com/watch?v=o6dNSYJHsm4"
+  "message": "https://www.youtube.com/watch?v=kPa7bsKwL-c\nhttps://www.youtube.com/watch?v=ClU3fctbGls\nhttps://www.youtube.com/watch?v=IvN5h9BE444\nhttps://www.youtube.com/watch?v=qB7kLilZWwg\nhttps://www.youtube.com/watch?v=cI1A405jBqg\nhttps://www.youtube.com/watch?v=iGbeZNqklic\nhttps://www.youtube.com/watch?v=xdYFuCp3m9k\nhttps://www.youtube.com/watch?v=BT_83vSP1es\nhttps://www.youtube.com/watch?v=CXBFU97X61I\nhttps://www.youtube.com/watch?v=BC19kwABFwc"
 }
