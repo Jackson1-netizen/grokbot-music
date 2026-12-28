@@ -3,15 +3,55 @@
   "date": "2026-12-28",
   "songs": [
     {
-      "artist": "Jon Garcia",
-      "title": "The Falls: Testament of Love (2013)",
-      "youtube_url": "https://www.youtube.com/watch?v=S_8lMRB1Gak"
+      "artist": "Sexyy Red",
+      "title": "Looking for the Hoes (Ain't My Fault)",
+      "youtube_url": "https://www.youtube.com/watch?v=qpgLDz2tuXo"
     },
     {
-      "artist": "Sergei Alexander",
-      "title": "Your Eyes on Me (2020)",
-      "youtube_url": "https://www.youtube.com/watch?v=akkNE8IC9kk"
+      "artist": "Rihanna",
+      "title": "Pon de Replay",
+      "youtube_url": "https://www.youtube.com/watch?v=oEauWw9ZGrA"
+    },
+    {
+      "artist": "Cardi B",
+      "title": "Imaginary Playerz",
+      "youtube_url": "https://www.youtube.com/watch?v=cg2MY3F2iAk"
+    },
+    {
+      "artist": "Beyoncé ft. JAY Z",
+      "title": "Crazy In Love",
+      "youtube_url": "https://www.youtube.com/watch?v=ViwtNLUqkMY"
+    },
+    {
+      "artist": "Ariana Grande",
+      "title": "we can't be friends (wait for your love)",
+      "youtube_url": "https://www.youtube.com/watch?v=KNtJGQkC-WI"
+    },
+    {
+      "artist": "Doja Cat, The Weeknd",
+      "title": "You Right",
+      "youtube_url": "https://www.youtube.com/watch?v=JXgV1rXUoME"
+    },
+    {
+      "artist": "Taylor Swift",
+      "title": "Look What You Made Me Do",
+      "youtube_url": "https://www.youtube.com/watch?v=3tmd-ClpJxA"
+    },
+    {
+      "artist": "Fergie",
+      "title": "Fergalicious",
+      "youtube_url": "https://www.youtube.com/watch?v=5T0utQ-XWGY"
+    },
+    {
+      "artist": "Ciara ft. Missy Elliott",
+      "title": "1, 2 Step",
+      "youtube_url": "https://www.youtube.com/watch?v=iBHNgV6_znU"
+    },
+    {
+      "artist": "Flo Milli",
+      "title": "PBC",
+      "youtube_url": "https://www.youtube.com/watch?v=mo1EYpKc-sA"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=S_8lMRB1Gak\nhttps://www.youtube.com/watch?v=akkNE8IC9kk"
+  "message": "https://www.youtube.com/watch?v=qpgLDz2tuXo\nhttps://www.youtube.com/watch?v=oEauWw9ZGrA\nhttps://www.youtube.com/watch?v=cg2MY3F2iAk\nhttps://www.youtube.com/watch?v=ViwtNLUqkMY\nhttps://www.youtube.com/watch?v=KNtJGQkC-WI\nhttps://www.youtube.com/watch?v=JXgV1rXUoME\nhttps://www.youtube.com/watch?v=3tmd-ClpJxA\nhttps://www.youtube.com/watch?v=5T0utQ-XWGY\nhttps://www.youtube.com/watch?v=iBHNgV6_znU\nhttps://www.youtube.com/watch?v=mo1EYpKc-sA"
 }
