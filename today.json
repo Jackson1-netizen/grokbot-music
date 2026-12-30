@@ -1,57 +1,17 @@
 {
   "send": "yes",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "songs": [
     {
-      "artist": "Rubi Rose",
-      "title": "Cherry",
-      "youtube_url": "https://www.youtube.com/watch?v=we7KjRHZEfg"
+      "artist": "Jon Garcia",
+      "title": "The Falls: Covenant of Grace (2016)",
+      "youtube_url": "https://www.youtube.com/watch?v=rUajc96jxrY"
     },
     {
-      "artist": "SZA",
-      "title": "Saturn",
-      "youtube_url": "https://www.youtube.com/watch?v=V2G8ESoDXm8"
-    },
-    {
-      "artist": "Lady Gaga",
-      "title": "Paparazzi",
-      "youtube_url": "https://www.youtube.com/watch?v=d2smz_1L2_0"
-    },
-    {
-      "artist": "Latto",
-      "title": "Bitch From Da Souf",
-      "youtube_url": "https://www.youtube.com/watch?v=k-yJVUsbe_c"
-    },
-    {
-      "artist": "Miley Cyrus",
-      "title": "Jaded",
-      "youtube_url": "https://www.youtube.com/watch?v=4q-Y6wt1h3k"
-    },
-    {
-      "artist": "Coi Leray ft. Pooh Shiesty",
-      "title": "BIG PURR (Prrdd)",
-      "youtube_url": "https://www.youtube.com/watch?v=oZTkSsd-ge4"
-    },
-    {
-      "artist": "Selena Gomez",
-      "title": "Come & Get It",
-      "youtube_url": "https://www.youtube.com/watch?v=n-D1EB74Ckg"
-    },
-    {
-      "artist": "Nicki Minaj ft. Lil Baby",
-      "title": "Do We Have A Problem?",
-      "youtube_url": "https://www.youtube.com/watch?v=yrGR11TDRYM"
-    },
-    {
-      "artist": "Dua Lipa",
-      "title": "Dance The Night",
-      "youtube_url": "https://www.youtube.com/watch?v=OiC1rgCPmUQ"
-    },
-    {
-      "artist": "Megan Thee Stallion ft. DaBaby",
-      "title": "Cry Baby",
-      "youtube_url": "https://www.youtube.com/watch?v=AqaQsL-8I_M"
+      "artist": "James Fanizza",
+      "title": "Sebastian (2017)",
+      "youtube_url": "https://www.youtube.com/watch?v=kqFh0CylEtQ"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=we7KjRHZEfg\nhttps://www.youtube.com/watch?v=V2G8ESoDXm8\nhttps://www.youtube.com/watch?v=d2smz_1L2_0\nhttps://www.youtube.com/watch?v=k-yJVUsbe_c\nhttps://www.youtube.com/watch?v=4q-Y6wt1h3k\nhttps://www.youtube.com/watch?v=oZTkSsd-ge4\nhttps://www.youtube.com/watch?v=n-D1EB74Ckg\nhttps://www.youtube.com/watch?v=yrGR11TDRYM\nhttps://www.youtube.com/watch?v=OiC1rgCPmUQ\nhttps://www.youtube.com/watch?v=AqaQsL-8I_M"
+  "message": "https://www.youtube.com/watch?v=rUajc96jxrY\nhttps://www.youtube.com/watch?v=kqFh0CylEtQ"
 }
