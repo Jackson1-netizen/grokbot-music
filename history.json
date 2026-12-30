@@ -5268,5 +5268,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=AqaQsL-8I_M"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "songs": [
+      {
+        "artist": "Katy Perry",
+        "title": "Last Friday Night (T.G.I.F.)",
+        "youtube_url": "https://www.youtube.com/watch?v=KlyXNRrsk4A"
+      },
+      {
+        "artist": "Missy Elliott ft. Pharrell Williams",
+        "title": "WTF (Where They From)",
+        "youtube_url": "https://www.youtube.com/watch?v=KO_3Qgib6RQ"
+      },
+      {
+        "artist": "Normani ft. Cardi B",
+        "title": "Wild Side",
+        "youtube_url": "https://www.youtube.com/watch?v=DFMEBquxeO8"
+      },
+      {
+        "artist": "Chappell Roan",
+        "title": "HOT TO GO!",
+        "youtube_url": "https://www.youtube.com/watch?v=xaPNR-_Cfn0"
+      },
+      {
+        "artist": "Kelly Clarkson",
+        "title": "Breakaway",
+        "youtube_url": "https://www.youtube.com/watch?v=c-3vPxKdj6o"
+      },
+      {
+        "artist": "Saweetie",
+        "title": "Is It The Way",
+        "youtube_url": "https://www.youtube.com/watch?v=kjfSPX3JW_4"
+      },
+      {
+        "artist": "Ariana Grande",
+        "title": "God is a woman",
+        "youtube_url": "https://www.youtube.com/watch?v=kHLHSlExFis"
+      },
+      {
+        "artist": "Britney Spears",
+        "title": "Till The World Ends",
+        "youtube_url": "https://www.youtube.com/watch?v=qzU9OrZlKb8"
+      },
+      {
+        "artist": "Beyoncé",
+        "title": "Irreplaceable",
+        "youtube_url": "https://www.youtube.com/watch?v=2EwViQxSJJQ"
+      },
+      {
+        "artist": "Fergie",
+        "title": "London Bridge (Oh Snap)",
+        "youtube_url": "https://www.youtube.com/watch?v=WD33ii01kXI"
+      }
+    ]
   }
 ]
