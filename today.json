@@ -3,15 +3,55 @@
   "date": "2026-12-31",
   "songs": [
     {
-      "artist": "Martín Deus",
-      "title": "My Best Friend (2018)",
-      "youtube_url": "https://www.youtube.com/watch?v=t4oHVzYabIE"
+      "artist": "Rihanna",
+      "title": "Disturbia",
+      "youtube_url": "https://www.youtube.com/watch?v=E1mU6h4Xdxc"
     },
     {
-      "artist": "D.M.W. Greer",
-      "title": "Burning Blue (2013)",
-      "youtube_url": "https://www.youtube.com/watch?v=qT9xiH1mVUw"
+      "artist": "Megan Thee Stallion & Dua Lipa",
+      "title": "Sweetest Pie",
+      "youtube_url": "https://www.youtube.com/watch?v=K7JrX7PHGBE"
+    },
+    {
+      "artist": "Olivia Rodrigo",
+      "title": "brutal",
+      "youtube_url": "https://www.youtube.com/watch?v=OGUy2UmRxJ0"
+    },
+    {
+      "artist": "Demi Lovato",
+      "title": "Heart Attack",
+      "youtube_url": "https://www.youtube.com/watch?v=AByfaYcOm4A"
+    },
+    {
+      "artist": "Eve ft. Alicia Keys",
+      "title": "Gangsta Lovin'",
+      "youtube_url": "https://www.youtube.com/watch?v=aNI8XFEAyI0"
+    },
+    {
+      "artist": "Ice Spice",
+      "title": "Munch (Feelin' U)",
+      "youtube_url": "https://www.youtube.com/watch?v=yF-NC3eRsqc"
+    },
+    {
+      "artist": "Tinashe",
+      "title": "Nasty",
+      "youtube_url": "https://www.youtube.com/watch?v=jrjESdPsLxE"
+    },
+    {
+      "artist": "Kesha",
+      "title": "We R Who We R",
+      "youtube_url": "https://www.youtube.com/watch?v=mXvmSaE0JXA"
+    },
+    {
+      "artist": "Miley Cyrus",
+      "title": "Angels Like You",
+      "youtube_url": "https://www.youtube.com/watch?v=Y0ORhLyJWuc"
+    },
+    {
+      "artist": "Lizzo",
+      "title": "Special",
+      "youtube_url": "https://www.youtube.com/watch?v=0ujjiNBQnmI"
     }
   ],
-  "message": "https://www.youtube.com/watch?v=t4oHVzYabIE\nhttps://www.youtube.com/watch?v=qT9xiH1mVUw"
+  "message": "https://www.youtube.com/watch?v=E1mU6h4Xdxc\nhttps://www.youtube.com/watch?v=K7JrX7PHGBE\nhttps://www.youtube.com/watch?v=OGUy2UmRxJ0\nhttps://www.youtube.com/watch?v=AByfaYcOm4A\nhttps://www.youtube.com/watch?v=aNI8XFEAyI0\nhttps://www.youtube.com/watch?v=yF-NC3eRsqc\nhttps://www.youtube.com/watch?v=jrjESdPsLxE\nhttps://www.youtube.com/watch?v=mXvmSaE0JXA\nhttps://www.youtube.com/watch?v=Y0ORhLyJWuc\nhttps://www.youtube.com/watch?v=0ujjiNBQnmI"
 }

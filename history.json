@@ -5323,5 +5323,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=WD33ii01kXI"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "songs": [
+      {
+        "artist": "Rihanna",
+        "title": "Disturbia",
+        "youtube_url": "https://www.youtube.com/watch?v=E1mU6h4Xdxc"
+      },
+      {
+        "artist": "Megan Thee Stallion & Dua Lipa",
+        "title": "Sweetest Pie",
+        "youtube_url": "https://www.youtube.com/watch?v=K7JrX7PHGBE"
+      },
+      {
+        "artist": "Olivia Rodrigo",
+        "title": "brutal",
+        "youtube_url": "https://www.youtube.com/watch?v=OGUy2UmRxJ0"
+      },
+      {
+        "artist": "Demi Lovato",
+        "title": "Heart Attack",
+        "youtube_url": "https://www.youtube.com/watch?v=AByfaYcOm4A"
+      },
+      {
+        "artist": "Eve ft. Alicia Keys",
+        "title": "Gangsta Lovin'",
+        "youtube_url": "https://www.youtube.com/watch?v=aNI8XFEAyI0"
+      },
+      {
+        "artist": "Ice Spice",
+        "title": "Munch (Feelin' U)",
+        "youtube_url": "https://www.youtube.com/watch?v=yF-NC3eRsqc"
+      },
+      {
+        "artist": "Tinashe",
+        "title": "Nasty",
+        "youtube_url": "https://www.youtube.com/watch?v=jrjESdPsLxE"
+      },
+      {
+        "artist": "Kesha",
+        "title": "We R Who We R",
+        "youtube_url": "https://www.youtube.com/watch?v=mXvmSaE0JXA"
+      },
+      {
+        "artist": "Miley Cyrus",
+        "title": "Angels Like You",
+        "youtube_url": "https://www.youtube.com/watch?v=Y0ORhLyJWuc"
+      },
+      {
+        "artist": "Lizzo",
+        "title": "Special",
+        "youtube_url": "https://www.youtube.com/watch?v=0ujjiNBQnmI"
+      }
+    ]
   }
 ]
