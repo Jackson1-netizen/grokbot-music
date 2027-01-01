@@ -5378,5 +5378,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=0ujjiNBQnmI"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "songs": [
+      {
+        "artist": "David Guetta ft. Sia",
+        "title": "Titanium",
+        "youtube_url": "https://www.youtube.com/watch?v=JRfuAukYTKg"
+      },
+      {
+        "artist": "Cardi B",
+        "title": "Thru Your Phone",
+        "youtube_url": "https://www.youtube.com/watch?v=6C_wxlp_QS0"
+      },
+      {
+        "artist": "Doja Cat",
+        "title": "Boss B*tch",
+        "youtube_url": "https://www.youtube.com/watch?v=RsW66teC0BQ"
+      },
+      {
+        "artist": "Nicki Minaj ft. 2 Chainz",
+        "title": "Beez In The Trap",
+        "youtube_url": "https://www.youtube.com/watch?v=yDwMsx6LSos"
+      },
+      {
+        "artist": "Billie Eilish",
+        "title": "Therefore I Am",
+        "youtube_url": "https://www.youtube.com/watch?v=RUQl6YcMalg"
+      },
+      {
+        "artist": "Beyoncé ft. JAY-Z",
+        "title": "Drunk in Love",
+        "youtube_url": "https://www.youtube.com/watch?v=p1JPKLa-Ofc"
+      },
+      {
+        "artist": "GloRilla",
+        "title": "Hollon",
+        "youtube_url": "https://www.youtube.com/watch?v=Uf8Uxgi1uwY"
+      },
+      {
+        "artist": "Ariana Grande",
+        "title": "One Last Time",
+        "youtube_url": "https://www.youtube.com/watch?v=BPgEgaPk62M"
+      },
+      {
+        "artist": "Lady Gaga",
+        "title": "The Edge Of Glory",
+        "youtube_url": "https://www.youtube.com/watch?v=QeWBS0JBNzQ"
+      },
+      {
+        "artist": "Katy Perry",
+        "title": "I Kissed A Girl",
+        "youtube_url": "https://www.youtube.com/watch?v=tAp9BKosZXs"
+      }
+    ]
   }
 ]
