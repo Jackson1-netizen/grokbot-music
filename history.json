@@ -5433,5 +5433,60 @@
         "youtube_url": "https://www.youtube.com/watch?v=tAp9BKosZXs"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "songs": [
+      {
+        "artist": "Missy Elliott",
+        "title": "Gossip Folks",
+        "youtube_url": "https://www.youtube.com/watch?v=kYKI8tAELXY"
+      },
+      {
+        "artist": "Mariah Carey",
+        "title": "We Belong Together",
+        "youtube_url": "https://www.youtube.com/watch?v=0habxsuXW4g"
+      },
+      {
+        "artist": "Selena Gomez",
+        "title": "Good For You",
+        "youtube_url": "https://www.youtube.com/watch?v=1TsVjvEkc4s"
+      },
+      {
+        "artist": "Megan Thee Stallion ft. Young Thug",
+        "title": "Don't Stop",
+        "youtube_url": "https://www.youtube.com/watch?v=6iuwBio5EUA"
+      },
+      {
+        "artist": "Fat Joe, Remy Ma ft. French Montana",
+        "title": "All The Way Up",
+        "youtube_url": "https://www.youtube.com/watch?v=y2ak_oBeC-I"
+      },
+      {
+        "artist": "Fergie ft. Ludacris",
+        "title": "Glamorous",
+        "youtube_url": "https://www.youtube.com/watch?v=q0SyUgw98tE"
+      },
+      {
+        "artist": "Miley Cyrus ft. Dua Lipa",
+        "title": "Prisoner",
+        "youtube_url": "https://www.youtube.com/watch?v=0ir1qkPXPVM"
+      },
+      {
+        "artist": "Britney Spears",
+        "title": "Gimme More",
+        "youtube_url": "https://www.youtube.com/watch?v=elueA2rofoo"
+      },
+      {
+        "artist": "Rihanna",
+        "title": "Shut Up And Drive",
+        "youtube_url": "https://www.youtube.com/watch?v=up7pvPqNkuU"
+      },
+      {
+        "artist": "Saweetie ft. Jhené Aiko",
+        "title": "Back to the Streets",
+        "youtube_url": "https://www.youtube.com/watch?v=n7JigFZ-iZQ"
+      }
+    ]
   }
 ]
